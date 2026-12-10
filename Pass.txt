@@ -1,0 +1,3029 @@
+{
+  "students": [
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Kim Anh",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Võ Cát Anh",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Cự Chí Dũng",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "La Ngọc Hân",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Nam Minh Hiếu",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Vừ Trung Hiếu",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Bùi Việt Hoàng",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Cao Xuân Luận",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Lô Vi Mạnh",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Lô Anh Minh",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Hoàng Thị Thảo My",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Kỳ Nam",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Lô Khả Ngân",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Vũ Bảo Ngân",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Vi Đức Nghĩa",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Thái Khắc Thiện Nhân",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Bùi Linh Nhi",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "La Quyền Pháp",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Đàm Phi",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Trần Đình Phúc",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Ốc Thị Khánh Quyên",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Tô Bá Toàn",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Đào Thị Hương Tràm",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Lô Thị Cẩm Tú",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Vừ Tuấn Tú",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Phương Uyên",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Vi Vỹ",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Hồ Như Ý",
+      "MatKhau": "LOP6A"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Đinh Thị Trâm Anh",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Hồ Nhã Anh",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phạm Dương Anh",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trần Diệu Anh",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Cao Nguyễn Gia Bảo",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Vi Thị Bảo Châu",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phạm Khánh Chi",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Thị Thu Diễm",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phan Viết Dương",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Lê Bảo Định",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trịnh Minh Hiển",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Đình Hiếu",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Thị Khánh Huyền",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phạm Trần Ngân Huyền",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Cụt Minh Khang",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trịnh Nguyễn Minh Khôi",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Viết Khuê",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Đào Đức Lộc",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phạm Thị Bảo Ngọc",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Trần Khôi Nguyên",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Công Đức Phát",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Duy Phước",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Ánh Phương",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Võ Hoài Phương",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trần Văn Sang",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Hoàng Phương Thảo",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Lương Khánh Thiện",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Nguyễn Thị Anh Thơ",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trần Thị Phương Thùy",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Trần Linh Thư",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Dương Mạnh Tú",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Đoàn Hồ Ái Vy",
+      "MatKhau": "LOP6B"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lầu Lan Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Vi Nguyệt Cát",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Nguyễn Thị Ngọc Hân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Hồ Khánh Hoàng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Cụt Khánh Huyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "La Thúy Huyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Nguyễn Hữu Anh Khang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Nguyễn Công Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lê Thị Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Hạ Đức Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Cao Kim Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Vừ Gia Nghĩa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Vi Thảo Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Nguyễn Thảo Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Xã Vi An Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "La An Phú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lô Thiên Phúc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lê Như Quỳnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Bùi Xuân Thạch",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "La Hải Thành",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Cụt Lý Thắng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Nguyễn Duy Thắng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Mùa Thanh Thuận",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lê Ngọc Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lê Nhã Trúc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Trần Tuấn Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lô Thị Tố Uyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lô Nhã Viên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Lầu Y Việt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Xồng Xụn Xài",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6C",
+      "HoTen": "Vừ Hoa Y",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Trần Thị Thảo An",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Nguyễn Vũ Bảo Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Vi Bảo Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Xeo Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Cao Thị Ngọc Bích",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Nguyễn Phan Linh Đan",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Nguyễn Thu Hiền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lương Trung Hiếu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Đỗ Đình Bảo Hoàng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lê Việt Hoàng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lô Thị Huyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Hà Mạnh Hưng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lê Nam Khánh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Hờ Anh Kỳ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Hạ Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Vi La An Na",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lô Hoàng Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Bùi Thu Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Kha Hảo Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Ngân Yến Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lương Thị Cẩm Nhung",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Nguyễn Võ Anh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Vy Tứ Quyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lầu Trung Sáng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Mùa Trung Thành",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Vi Diễm Thư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lục Tiểu Yến Vy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6D",
+      "HoTen": "Lầu Bá Xu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vi Lê Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lâm Ngọc Bích",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Và Biên Cương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "La Thành Danh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Trần Thế Doanh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lục Hải Đăng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vi Nguyên Giáp",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vi Thị Hồng Hạnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Hồ Thuý Hằng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lê Nguyễn Minh Huy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lương Gia Huy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lữ Nguyên Khôi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lương Tuấn Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vi Dương Kỳ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Phạm Đức Mạnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Xã Kim Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lô Bảo Ngọc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vi Đình Đăng Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Và Như Nguyệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lê Nguyễn An Nhiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Mùa Thị Mỉ Nương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Hạ Y Phương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Hờ Thị Li Sa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lữ Ngọc Sáng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vừ A Sử",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vừ Công Sỹ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lê Đức Thành",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Vừ Biên Thuỳ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Xồng Thị Ngọc Thuỳ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lô Thị Hoài Thương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "La Phúc Tinh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Kha Thành Tôn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Nguyễn Yến Trang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Hoàng Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Nguyễn Thị Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Nguyễn Doãn Minh Tuấn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7A",
+      "HoTen": "Lô Vi Bảo Yến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trần Thị Hoài An",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Ngọc Tuấn Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Bùi Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trần Ngọc Bích",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Lữ Vi Cầm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Thảo Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trịnh Ngọc Quỳnh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Lưu Trường Dũng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Đình Gia Huy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Gia Huy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Sỹ Bảo Khang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Hữu Đăng Khoa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trần Tuấn Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Gia Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Phan Thị Thảo Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Ngô Bảo Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trần Ngọc Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Khánh Ly",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trần Nhật Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Phạm Kim Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Như Ngọc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Kế Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Bùi An Nhiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Đặng Lưu Hữu Phát",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Lê Hồng Phong",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Dềnh Minh Phú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Trịnh Phương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Già Mạnh Tiến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Hoàng Minh Tuệ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Ngọc Tường Vy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Hoàng Thị Tường Vy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Thị Thu Hoài",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7B",
+      "HoTen": "Nguyễn Đình Phát",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Hạ Vân Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lữ Nam Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Mùa Phương Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Trần Ngọc Kim Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Vi Đức Duẩn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Khánh Duy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lê Anh Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Vi Quốc Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Kha Hoàng Hải",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Hoàng Minh Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Kha Chấn Hưng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Trọng Phú Khang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Lê Minh Khôi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lầu K Lìa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Mai Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Bùi Hoàng Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Khánh Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Phan Hoàng Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Thị Hoài Mơ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Kha An Na",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Ty Na",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Vũ Hải Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Hồ Nguyên Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Bá Pháp",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Trần Hoàng Phát",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lương Thế Quyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Thanh Sơn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Hoàng Nhật Tân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Kha Thị Phương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Loong Thị Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Thị Thúy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Giang Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lương Minh Tuệ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Nguyễn Minh Vũ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Lô Thảo Vy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Hạ Gầu Xư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "7",
+      "Lop": "7C",
+      "HoTen": "Trương Ánh Viên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Ốc Khánh An",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lê Văn Đức Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Tuấn Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Hữu Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Kha Vi Thảo Đan",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Hoa Chí Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Tiến Thành Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Thanh Hải",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Hoàng Quang Hào",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Hồ Gia Hân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Vi Đức Hoàng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Vừ Mạnh Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lê Quốc Hưng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Đăng Khoa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Cao Tiến Lam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Trương Nguyễn Huy Lâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Ngọc Thảo Lê",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Hữu Kỳ Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Khánh Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Đặng Bảo Ngọc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Trung Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "La Vi Quỳnh Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Thị Hồng Nhung",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Phan Hoàng Phúc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Vi Đức Phước",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Hà Đức Quang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lỳ Đăng Quang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Kha Thị Bảo Quyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Ngô Thị Ngọc Quỳnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Hoàng Minh Thản",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Thị Anh Thơ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Phạm Hoàng Ngọc Thuận",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Đậu Thị Ngân Thùy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Nguyễn Thị Minh Thùy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Phạm Hoài Thương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Đức Tiến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "La Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Tuấn Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Hờ Y Xư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Vi Thị Bảo Yến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Đậu Thị Minh Hằng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8A",
+      "HoTen": "Lô Bảo Khang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phạm Nhã An",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Bá Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Nguyễn Ngọc Ánh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Lô Thái Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Thái Khắc Thiện Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Vi Chí Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Lữ Dương Bình",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Thị Bảo Châu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Kha Đức Dũng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Văn Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Hồ Thị Ngọc Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Thị Gia Hân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phan Bảo Hân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Minh Hiển",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Hồ Xuân Hiếu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Lê Ngọc Khánh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Dương Mạnh Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Tuệ Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Thái Thị Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phan Thành Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Vũ Khánh Ly",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Đậu Bá Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Võ Thảo My",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phan Thái Bảo Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Trần Tuệ Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Đào Thị Kim Ngân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Hoàng Thị Bảo Ngọc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Lê Gia Nhật",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Mạnh Sang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phạm Ngọc Thái",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Đình Thiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Thế Thịnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Thái Doãn Hưng Thịnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Ngọc Thư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Phạm Minh Thư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Nguyễn Thị Thảo Tiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Vi Thị Thùy Trang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Vi Minh Tuệ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Dương Thảo Uyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8B",
+      "HoTen": "Hoàng Tường Duy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Hồ Thị Trâm Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vũ Lan Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Nguyễn Văn Gia Bảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Ngọc Bảo Châu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Nguyễn Thị Mai Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Hồng Khánh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Nguyễn Văn Công Chính",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Biên Cương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Tăng Ngọc Diệp",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Hải Đăng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Trần Minh Đức",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Kha Đức Hiếu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Nguyễn May Hiếu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vang Gia Huy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lô Duy Hưng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Bảo Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lê Thị Khánh Ly",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Nhật Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Duy Nhất",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Thị Ngọc Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Thị Bảo Như",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Bùi Xuân Phi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Cụt Thái Phi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Thế Quang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Ngọc Quyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Vi Thảo Quyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Thái Sơn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Nguyễn Phương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Trần Thị Thanh Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Vi Hương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Và Hồng Thủy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Mạc Huyền Trang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lô Tiến Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Cự Bá Tuấn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lô Nhã Uyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lương Thị Ngọc Vy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lê An Phú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Cao Ngôn Phi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lê Vĩnh Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Trần Thị Diệu Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "8",
+      "Lop": "8C",
+      "HoTen": "Lô Thị Tú Uyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Bảo Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Băng Băng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Đặng Vũ Linh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lê Bảo Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lô Quang Dũng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Hạ Thùy Dương",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Hữu Nhật Đăng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Vi Thị Hà Giang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lầu Y Mỹ Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lê Khắc Hiếu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lô Hiếu Hoàng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Vi Thị Ánh Hồng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Bùi Tiến Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "La Đức Kiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Già Mai Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Moong Tú Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Doãn Thùy Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Hoàng Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Thảo Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Trần Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lương Tuệ Mẫn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Vũ Thái Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Phạm Hải Nam",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Phương Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Phương Nhung",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Phan Hữu Pháp",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lô Hải Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Hoàng Lê Thục Quyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Trần Phương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lương Thị Mai Thi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lương Thái Tôn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lương Quỳnh Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "La Hoàng Vân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Nguyễn Trọng Quang Vinh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Lương Hoàng Yến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9A",
+      "HoTen": "Vừ Hải Yến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Bùi Nguyễn Kim Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Phan Hoàng Bách",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Khánh Băng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Minh Châu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Nguyễn Khánh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Đinh Phương Linh Đan",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Tuệ Đan",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Phạm Thị Ngân Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Phạm Trần Ngân Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Hoàng Minh Khuê",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Phan Trung Kiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Lê Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Thùy Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Hoàng My",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Bảo Ngọc",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Lầu Vũ Kỷ Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Vi Vân Nhã",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Quang Nhật",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Lộc Nguyễn Thục Oanh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Gia Pháp",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Nam Phong",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Phan Minh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Minh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Thái Ngô Quyền",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Bá Sang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Tăng Tiến An Thiên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Thảo Trang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Đinh Thùy Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Hữu Trí",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Lô Hoài Uyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Đào Lê Yến Vũ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Trần Tuấn Vũ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Hoàng Triều Vỹ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9B",
+      "HoTen": "Nguyễn Đặng Cẩm Xuyến",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Bùi Công Bách",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Hoàng Linh Châu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Vi Thùy Doanh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lầu Thị Dở",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Võ Hồng Dũng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Vi Trọng Đạt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lỳ Thị Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Ngọc Hải",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Kha Thúy Hằng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Phạm Văn Hậu",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Hạ Huy Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Trần Bá Hưng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Xeo Quốc Khánh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Mùa Mái Lìa",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Thị Khánh Linh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Hồ Viết Phi Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lương Gia Long",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Hắp Thị Thảo Ly",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lê Nhật Minh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Ngọc Thảo Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Hoàng Nhật",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Trần Văn Nhật",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lô Thị Tâm Như",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Nhật Quang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Cao Tiến Thắng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Nguyễn Tất Thắng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Kha Phương Thùy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Vi Thị Kim Thư",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Hoàng Ngọc Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Xeo Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lương Thanh Vân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Lương Anh Vũ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9C",
+      "HoTen": "Trần Hưng Uy Vũ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lô Danh Kỳ An",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lê Thị Ngọc Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Nguyễn Mai Anh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lín Xên Khăm Bun",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Hoàng Thị Ánh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Nguyễn Khánh Chi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Hạ Anh Dũng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vừ Bá Đức",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Cụt Thị Ngọc Hà",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Hoàng Hải",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lương Ngọc Hạnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lê Thị Thanh Hằng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Kha Thị Ngọc Hân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Hờ Sỹ Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lô Nhật Hùng",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Trịnh Khiêm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Đình Khiêm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Phạm Văn Kiệt",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Nam Kỳ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vừ Y Mạ",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Mùa Sùng Mạnh",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lê Thị Trà My",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Đặng Thị Bảo Nguyên",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Thị Minh Nhi",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "La Thị Quỳnh Như",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lữ Mạnh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Trần Mạnh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Mạnh Quân",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lữ Thị Phương Thảo",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Mùa Xuân Thìn",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Trần Thị Bích Thủy",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lữ Thị Huyền Trang",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Đặng Thị Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Hà Thị Ngọc Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Lương Thị Bảo Trâm",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Vi Tuấn Tú",
+      "MatKhau": "123456"
+    },
+    {
+      "Khoi": "9",
+      "Lop": "9D",
+      "HoTen": "Hạ Thị Hải Yến",
+      "MatKhau": "123456"
+    }
+  ],
+  "teachers": [
+    {
+      "TaiKhoan": "Vonhuly",
+      "HoTen": "Võ Như Lý",
+      "MatKhau": "123456789",
+      "MonDay": "KHTN"
+    },
+    {
+      "TaiKhoan": "Hoducminh",
+      "HoTen": "Hồ Đức Minh",
+      "MatKhau": "123456789",
+      "MonDay": "Tin học, Âm nhạc"
+    }
+  ],
+  "exams": [
+    {
+      "MaDe": "K7_Tin học_KIỂM TRA THƯỜNG XUYÊN HK1",
+      "Khoi": "7",
+      "Mon": "Tin học",
+      "TenDe": "KIỂM TRA THƯỜNG XUYÊN HK1",
+      "NguoiTao": "Quản trị viên",
+      "DuLieuJSON": "{\"duration\": 45, \"questions\": [{\"type\": \"TN\", \"text\": \"Thiết bị nào sau đây có cả hai chức năng vừa là thiết bị vào vừa là thiết bị ra?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Bàn phím.\", \"B\": \"Máy in.\", \"C\": \"Màn hình cảm ứng.\", \"D\": \"Chuột máy tính.\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Phần mềm nào sau đây là hệ điều hành dành cho máy tính?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Windows 10.\", \"B\": \"Microsoft Word.\", \"C\": \"Google Chrome.\", \"D\": \"Scratch.\"}, \"correct\": \"A\"}, {\"type\": \"TN\", \"text\": \"Tệp văn bản tạo bởi phần mềm Microsoft Word thường có phần mở rộng là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \".jpg hoặc .png\", \"B\": \".doc hoặc .docx\", \"C\": \".exe hoặc .msi\", \"D\": \".mp3 hoặc .mp4\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Mật khẩu nào sau đây được đánh giá là mật khẩu mạnh?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"12345678\", \"B\": \"nguyenvanan\", \"C\": \"An@2026#Lop7\", \"D\": \"01012012\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Website nào sau đây là mạng xã hội dùng để chia sẻ video?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"YouTube.\", \"B\": \"Unikey.\", \"C\": \"Windows Defender.\", \"D\": \"File Explorer.\"}, \"correct\": \"A\"}, {\"type\": \"TN\", \"text\": \"Cách ứng xử nào sau đây là đúng khi vô tình truy cập vào trang web có nội dung xấu?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Tiếp tục xem nội dung trên trang web đó.\", \"B\": \"Gửi đường liên kết trang web cho bạn bè.\", \"C\": \"Đóng ngay trang web và báo cho người lớn.\", \"D\": \"Lưu lại địa chỉ trang web để xem sau.\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Trên trang tính, địa chỉ của ô nằm ở giao của cột C và hàng 5 được viết là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"5C\", \"B\": \"C5\", \"C\": \"C:5\", \"D\": \"5:C\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Khi nhập công thức tính toán vào một ô tính, kí tự đầu tiên bắt buộc phải gõ là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Dấu cộng (+)\", \"B\": \"Dấu hai chấm (:)\", \"C\": \"Dấu bằng (=)\", \"D\": \"Dấu sao (*)\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Khi cắm dây nguồn cho máy tính để bàn, ta nên thực hiện vào thời điểm nào để đảm bảo an toàn điện?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Cắm dây nguồn trước khi lắp bàn phím, chuột và màn hình.\", \"B\": \"Cắm dây nguồn sau khi đã kết nối xong các thiết bị ngoại vi.\", \"C\": \"Cắm dây nguồn cùng lúc với khi bật công tắc màn hình.\", \"D\": \"Cắm dây nguồn bất kì lúc nào trong quá trình tháo lắp linh kiện.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Khi nhập dữ liệu vào ô tính theo mặc định, dữ liệu nào sau đây sẽ tự động căn thẳng lề trái?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"8.5\", \"B\": \"9/23/2026\", \"C\": \"Lop 7A\", \"D\": \"25000\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Tại ô E4 có công thức =C4*D4. Nếu sao chép công thức này xuống ô E6 thì công thức tại ô E6 là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"\", \"B\": \"\", \"C\": \"\", \"D\": \"\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Cho các ô A1 = 10, A2 = \\\"Không\\\", A3 = 20, A4 để trống. Công thức =AVERAGE(A1:A4) cho kết quả là bao nhiêu?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"7.5\", \"B\": \"10\", \"C\": \"15\", \"D\": \"30\"}, \"correct\": \"C\"}, {\"type\": \"DS\", \"text\": \"Xét tính đúng hoặc sai của các nhận định sau đây (Đúng 0 ý: 0đ; 1 ý: 0,1đ; 2 ý: 0,25đ; 3 ý: 0,5đ; 4 ý: 1,0đ):\", \"image\": \"\", \"score\": 1.0, \"sub_questions\": {\"a\": \"Phần mềm diệt virus giúp phát hiện, ngăn chặn virus và các phần mềm độc hại xâm nhập máy tính.\", \"b\": \"Cấu trúc cú pháp chung của hàm trong bảng tính là =<tên hàm>(<các tham số>).\", \"c\": \"Khi sao lưu cục bộ trên cùng ổ cứng máy tính, nếu ổ cứng bị hỏng thì bản sao lưu vẫn khôi phục được bình thường.\", \"d\": \"Hàm COUNT(B2:B6) đếm tất cả các ô có dữ liệu, bao gồm cả các ô chứa chữ cái và ô trống.\"}, \"answers\": {\"a\": \"Đúng\", \"b\": \"Đúng\", \"c\": \"Sai\", \"d\": \"Sai\"}}, {\"type\": \"TL\", \"text\": \"1. Liệt kê 3 chức năng cơ bản của hệ điều hành.\\n2. Nêu 3 quy tắc ứng xử có văn hoá và an toàn khi giao tiếp qua mạng.\", \"image\": \"\", \"score\": 3.0, \"rubric\": \"1. Ba chức năng cơ bản của hệ điều hành (1,50 điểm - Mức độ Biết):\\n- Quản lí các thiết bị và dữ liệu của máy tính, điều khiển chúng phối hợp hoạt động nhịp nhàng (0,50 điểm).\\n- Cung cấp và quản lí môi trường trao đổi thông tin (giao diện) giữa người sử dụng và máy tính (0,50 điểm).\\n- Cung cấp, quản lí môi trường cho phép người sử dụng chạy các phần mềm ứng dụng trên máy tính (0,50 điểm).\\n\\n2. Ba quy tắc ứng xử có văn hoá và an toàn khi giao tiếp qua mạng (1,50 điểm - Mức độ Hiểu):\\n- Tôn trọng mọi người, sử dụng ngôn ngữ, hình ảnh lịch sự, văn minh (0,50 điểm).\\n- Bảo vệ thông tin cá nhân của bản thân; không tự ý đăng tải thông tin, hình ảnh của người khác khi chưa được phép (0,50 điểm).\\n- Chỉ truy cập trang web phù hợp lứa tuổi; nhờ bố mẹ, thầy cô hỗ trợ khi gặp nội dung xấu hoặc bị bắt nạt trên mạng (0,50 điểm).\"}, {\"type\": \"TL\", \"text\": \"Cho bảng dữ liệu điểm kiểm tra của một nhóm học sinh trên trang tính như sau: [anh]\\nYêu cầu:\\n1. Nêu lợi ích của việc sử dụng địa chỉ ô trong công thức thay vì nhập trực tiếp giá trị số.\\n2. Viết công thức hoặc hàm (sử dụng địa chỉ ô) để tính:\\n   a) Tổng điểm của bạn An tại ô D2 và điểm Trung bình của bạn An tại ô E2.\\n   b) Điểm Tin học cao nhất của cả nhóm tại ô C5 và điểm Toán thấp nhất của cả nhóm tại ô B6.\\n3. Tính giá trị kết quả hiển thị tại các ô D2, E2, C5, B6.\", \"image\": \"data:image/jpeg;base64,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\", \"score\": 3.0, \"rubric\": \"1. Lợi ích của việc dùng địa chỉ ô trong công thức (0,25 điểm - Mức độ Hiểu):\\n- Khi dữ liệu ở các ô gốc thay đổi, kết quả tính toán sẽ được tự động cập nhật chính xác (0,25 điểm).\\n\\n2. Viết công thức / hàm tại các ô tính (1,75 điểm - Mức độ Vận dụng):\\na) Tính cho bạn An:\\n- Tại ô D2 (Tổng điểm): =B2+C2 hoặc =SUM(B2:C2) (0,50 điểm).\\n- Tại ô E2 (Trung bình): =AVERAGE(B2:C2) hoặc =(B2+C2)/2 (0,50 điểm).\\nb) Tìm giá trị cao nhất, thấp nhất:\\n- Tại ô C5 (Điểm Tin học cao nhất): =MAX(C2:C4) (0,375 điểm).\\n- Tại ô B6 (Điểm Toán thấp nhất): =MIN(B2:B4) (0,375 điểm).\\n\\n3. Kết quả hiển thị tại các ô (1,00 điểm - Mức độ Vận dụng):\\n- Ô D2 = 18 (0,25 điểm).\\n- Ô E2 = 9 (0,25 điểm).\\n- Ô C5 = 10 (0,25 điểm).\\n- Ô B6 = 7 (0,25 điểm).\"}]}"
+    },
+    {
+      "MaDe": "K6_Tin học_KIỂM TRA THƯỜNG XUYÊN LẦN 1",
+      "Khoi": "6",
+      "Mon": "Tin học",
+      "TenDe": "KIỂM TRA THƯỜNG XUYÊN LẦN 1",
+      "NguoiTao": "Quản trị viên",
+      "DuLieuJSON": "{\"duration\": 45, \"questions\": [{\"type\": \"TN\", \"text\": \"Trong hoạt động thông tin của con người, vật mang tin được hiểu là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Là những hiểu biết của con người về thế giới xung quanh sau khi tiếp nhận dữ liệu.\", \"B\": \"Là vật, phương tiện được dùng để lưu trữ và truyền tải thông tin (như giấy, đĩa CD, thẻ nhớ).\", \"C\": \"Là bộ xử lí trung tâm thực hiện các phép tính số học bên trong máy tính.\", \"D\": \"Là các tín hiệu điện từ chỉ tồn tại khi máy tính đang kết nối với mạng Internet.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Quá trình xử lí thông tin trong máy tính bao gồm bốn hoạt động cơ bản nào sau đây?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Thu nhận thông tin, lưu trữ thông tin, xử lí thông tin và truyền thông tin.\", \"B\": \"Soạn thảo văn bản, vẽ tranh, nghe nhạc và chơi trò chơi điện tử.\", \"C\": \"Kết nối dây mạng, cài đặt trình duyệt, gõ từ khoá và tắt máy tính.\", \"D\": \"Chụp ảnh, in tài liệu, sao chép tệp và xoá thư mục rác.\"}, \"correct\": \"A\"}, {\"type\": \"TN\", \"text\": \"Trong máy tính, mọi thông tin (văn bản, hình ảnh, âm thanh) đều được biểu diễn dưới dạng nào?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Dãy các chữ cái in hoa trong bảng chữ cái tiếng Việt.\", \"B\": \"Dãy bit chỉ gồm hai kí hiệu 0 và 1.\", \"C\": \"Các kí hiệu toán học từ 0 đến 9 kết hợp với dấu thập phân.\", \"D\": \"Các sóng âm thanh truyền trực tiếp qua không khí.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Đơn vị cơ bản dùng để đo lượng thông tin (dung lượng lưu trữ dữ liệu) trong máy t��nh là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Mét (m).\", \"B\": \"Giây (s).\", \"C\": \"Byte (B).\", \"D\": \"Hertz (Hz).\"}, \"correct\": \"C\"}, {\"type\": \"TN\", \"text\": \"Một mạng máy tính bao gồm những thành phần chủ yếu nào sau đây?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Chỉ cần hai máy tính để bàn đặt cạnh nhau trong cùng một phòng học.\", \"B\": \"Các thiết bị đầu cuối, các thiết bị kết nối mạng và phần mềm mạng.\", \"C\": \"Chỉ gồm một máy chủ duy nhất và một máy in phun màu.\", \"D\": \"Chỉ gồm các đường dây cáp điện nối từ ổ cắm tới màn hình.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Đặc điểm nổi bật nào giúp Internet trở thành mạng máy tính lớn nhất hiện nay?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Chỉ kết nối các máy tính trong phạm vi một trường học hoặc một cơ quan.\", \"B\": \"Là mạng toàn cầu kết nối hàng triệu mạng máy tính và thiết bị trên khắp thế giới, không thuộc sở hữu của riêng cá nhân hay tổ chức nào.\", \"C\": \"Chỉ hoạt động khi tất cả các máy tính sử dụng chung một loại dây cáp đồng trục.\", \"D\": \"Chỉ cho phép gửi thư điện tử mà không thể truyền tải hình ảnh hay video.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Phần mềm ứng dụng nào sau đây được dùng để truy cập các trang web và khai thác thông tin trên World Wide Web?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Phần mềm soạn thảo văn bản Microsoft Word.\", \"B\": \"Phần mềm trình duyệt web (như Google Chrome, Microsoft Edge, Mozilla Firefox).\", \"C\": \"Phần mềm bảng tính điện tử Microsoft Excel.\", \"D\": \"Phần mềm luyện gõ bàn phím RapidTyping.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Khi sử dụng máy tìm kiếm (như Google, Bing) để tra cứu thông tin trên Internet, người dùng nhập nội dung gì vào ô tìm kiếm?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Mật khẩu đăng nhập của máy tính cá nhân.\", \"B\": \"Từ khoá (một từ hoặc cụm từ liên quan đến nội dung cần tìm).\", \"C\": \"Toàn bộ nội dung của một cuốn sách giáo khoa dày hàng trăm trang.\", \"D\": \"Số hiệu của bộ vi xử lí đang lắp bên trong thân máy tính.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Khi em nhìn thấy đèn tín hiệu giao thông chuyển sang màu đỏ và dừng xe lại trước vạch kẻ đường, đâu là thông tin và đâu là hành động xử lí thông tin?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Ánh sáng màu đỏ là thông tin; việc nhìn thấy ánh sáng đỏ là hành động truyền thông tin.\", \"B\": \"Ý nghĩa \\\"cấm đi tiếp, phải dừng lại\\\" là thông tin; việc quyết định phanh xe dừng lại trước vạch kẻ đường là kết quả xử lí thông tin.\", \"C\": \"Chiếc cột đèn giao thông là dữ liệu số; bánh xe dừng lại là vật mang tin.\", \"D\": \"Vạch kẻ đường là bộ nhớ ngoài; mắt người là thiết bị ra của máy tính.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Trong thư viện của trường học có 30 máy tính được kết nối thành một mạng nội bộ (LAN) và dùng chung một máy in mạng. Lợi ích trực tiếp nhất của việc kết nối mạng trong tình huống này là gì?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Tất cả 30 máy tính đều có thể gửi lệnh in tới cùng một máy in mà không cần phải sao chép tệp sang USB rồi cắm vào từng máy.\", \"B\": \"Mỗi máy tính sẽ tự động tăng gấp đôi dung lượng ổ đĩa cứng mà không cần lắp thêm linh kiện.\", \"C\": \"Các máy tính không cần sử dụng nguồn điện vẫn có thể hoạt động bình thường.\", \"D\": \"Tự động sửa toàn bộ lỗi chính tả trong mọi văn bản mà học sinh soạn thảo.\"}, \"correct\": \"A\"}, {\"type\": \"TN\", \"text\": \"Vì sao văn bản trên các trang web được gọi là siêu văn bản (Hypertext)?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"Vì trang web chỉ chứa duy nhất các dòng chữ đen trắng và không thể chèn hình ảnh.\", \"B\": \"Vì ngoài văn bản, hình ảnh, âm thanh, video, trang web còn chứa các siêu liên kết (Hyperlink) dẫn tới trang web khác hoặc vị trí khác khi nháy chuột vào.\", \"C\": \"Vì kích thước chữ trên trang web luôn lớn gấp nhiều lần so với chữ in trên sách báo.\", \"D\": \"Vì siêu văn bản chỉ có thể đọc được trên các máy chủ đặt tại trung tâm dữ liệu.\"}, \"correct\": \"B\"}, {\"type\": \"TN\", \"text\": \"Một thẻ nhớ điện thoại có dung lượng lưu trữ là 4 GB. Nếu quy đổi theo chuẩn tin học (1 GB = 1024 MB), thẻ nhớ này có dung lượng bằng bao nhiêu Megabyte (MB)?\", \"image\": \"\", \"score\": 0.25, \"options\": {\"A\": \"4000 MB.\", \"B\": \"4096 MB.\", \"C\": \"2048 MB.\", \"D\": \"1024 MB.\"}, \"correct\": \"B\"}, {\"type\": \"DS\", \"text\": \"Xét tính đúng hoặc sai của các nhận định sau đây về mạng máy tính, Internet và World Wide Web (Quy tắc chấm điểm: đúng 0 ý được 0 điểm; đúng 1 ý được 0,1 điểm; đúng 2 ý được 0,25 điểm; đúng 3 ý được 0,5 điểm; đúng 4 ý được 1,0 điểm):\", \"image\": \"\", \"score\": 1.0, \"sub_questions\": {\"a\": \"Mạng không dây (Wi-Fi) sử dụng sóng điện từ để truyền thông tin nên thuận tiện cho các thiết bị di động như điện thoại thông minh, máy tính xách tay kết nối mạng.\", \"b\": \"World Wide Web (WWW) là một hệ thống các website trên Internet được liên kết với nhau thông qua các siêu liên kết.\", \"c\": \"Internet và World Wide Web là hai tên gọi hoàn toàn đồng nhất của cùng một dịch vụ, ngoài duyệt web ra thì Internet không còn dịch vụ nào khác.\", \"d\": \"Mọi thông tin đăng tải trên các trang web công cộng trên Internet đều đã được kiểm chứng chính xác tuyệt đối nên học sinh có thể tin tưởng hoàn toàn mà không cần kiểm tra nguồn gốc.\"}, \"answers\": {\"a\": \"Đúng\", \"b\": \"Đúng\", \"c\": \"Sai\", \"d\": \"Sai\"}}, {\"type\": \"TL\", \"text\": \"Trình bày sự khác nhau giữa thông tin và dữ liệu, nêu một ví dụ minh hoạ chỉ rõ đâu là dữ liệu, đâu là thông tin và đâu là vật mang tin. Đồng thời, giải thích vì sao máy tính cần chuyển đổi mọi dạng thông tin về dãy bit (gồm các kí hiệu 0 và 1) để xử lí và lưu trữ.\", \"image\": \"\", \"score\": 3.0, \"rubric\": \"1. Phân biệt thông tin, dữ liệu và nêu ví dụ minh hoạ (1,50 điểm - Mức độ Biết):\\n- Khái niệm và sự khác nhau (0,75 điểm):\\n  + Dữ liệu là những gì được ghi lại trên vật mang tin dưới dạng con số, chữ viết, hình ảnh, âm thanh... làm cơ sở để rút ra thông tin (0,40 điểm).\\n  + Thông tin là những gì đem lại sự hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình; thông tin được rút ra từ dữ liệu (0,35 điểm).\\n- Ví dụ minh hoạ đầy đủ 3 yếu tố (0,75 điểm): Ví dụ tấm biển báo giao thông có vẽ hình chiếc xe đạp nằm trong vòng tròn viền đỏ đặt ở đầu ngõ:\\n  + Dữ liệu: Hình vẽ chiếc xe đạp trong vòng tròn viền đỏ trên mặt biển (0,25 điểm).\\n  + Vật mang tin: Tấm biển báo bằng kim loại (0,25 điểm).\\n  + Thông tin: Hiểu biết rằng đoạn đường này cấm xe đạp đi vào (0,25 điểm).\\n\\n2. Giải thích vì sao máy tính biểu diễn thông tin bằng dãy bit (1,50 điểm - Mức độ Hiểu):\\n- Các linh kiện điện tử bên trong máy tính hoạt động dựa trên hai trạng thái vật lí ổn định và tin cậy là có dòng điện (đóng mạch, tương ứng với kí hiệu 1) và không có dòng điện (ngắt mạch, tương ứng với kí hiệu 0) (0,75 điểm).\\n- Nhờ sử dụng bảng mã nhị phân chỉ gồm hai kí hiệu 0 và 1, máy tính có thể dễ dàng mã hoá, tính toán chính xác, lưu trữ đồng nhất mọi loại dữ liệu phức tạp (văn bản, hình ảnh, âm thanh, video) bằng các mạch điện tử tốc độ cao (0,75 điểm).\"}, {\"type\": \"TL\", \"text\": \"Nêu vai trò của từ khoá khi sử dụng máy tìm kiếm trên Internet. Vận dụng kiến thức từ Bài 1 đến Bài 7, em hãy xây dựng phương án tìm kiếm và lưu trữ tư liệu cho bài thuyết trình nhóm với chủ đề \\\"Bảo vệ môi trường xanh tại địa phương\\\" theo các yêu cầu sau:\\na) Đề xuất 2 cụm từ khoá tìm kiếm ngắn gọn, chính xác (đặt trong dấu ngoặc kép nếu cần) để thu hẹp phạm vi kết quả tìm kiếm trên máy tìm kiếm.\\nb) Nêu 2 tiêu chí giúp em kiểm tra và lựa chọn trang web có nguồn thông tin đáng tin cậy.\\nc) Nhóm em tải về 15 bức ảnh (mỗi ảnh dung lượng 4 MB) và 2 đoạn video ngắn (mỗi video dung lượng 220 MB). Hãy tính tổng dung lượng (theo đơn vị MB) của toàn bộ tư liệu này và cho biết một thẻ nhớ trống có dung lượng 1 GB (1 GB = 1024 MB) có đủ chỗ lưu trữ toàn bộ tư liệu đó hay không, còn dư hoặc thiếu bao nhiêu MB?\", \"image\": \"\", \"score\": 3.0, \"rubric\": \"1. Vai trò của từ khoá khi sử dụng máy tìm kiếm trên Internet (0,25 điểm - Mức độ Hiểu):\\n- Từ khoá là từ hoặc cụm từ ngắn gọn thể hiện nội dung chính cần tìm; giúp máy tìm kiếm đối chiếu trong cơ sở dữ liệu và trả về danh sách các trang web có liên quan trực tiếp, giúp người dùng tìm thấy thông tin nhanh chóng và chính xác hơn (0,25 điểm).\\n\\n2. Vận dụng lập phương án tìm kiếm, đánh giá nguồn tin và tính toán lưu trữ (2,75 điểm - Mức độ Vận dụng):\\na) Đề xuất 2 cụm từ khoá tìm kiếm hiệu quả (0,75 điểm):\\n  - Từ khoá 1: \\\"bảo vệ môi trường xanh\\\" học sinh (0,375 điểm).\\n  - Từ khoá 2: \\\"phân loại rác thải tại nguồn\\\" địa phương (0,375 điểm).\\nb) Hai tiêu chí đánh giá độ tin cậy của trang web (0,75 điểm):\\n  - Kiểm tra nguồn gốc trang web: Ưu tiên các trang web chính thống của cơ quan nhà nước (.gov.vn), tổ chức giáo dục (.edu.vn), báo chí uy tín hoặc tổ chức môi trường được công nhận (0,40 điểm).\\n  - Kiểm tra tính cập nhật và đối chiếu thông tin: Xem thời gian đăng bài gần đây, tác giả rõ ràng và đối chiếu số liệu giữa nhiều trang web uy tín khác nhau (0,35 điểm).\\nc) Tính toán dung lượng lưu trữ và đối chiếu thẻ nhớ 1 GB (1,25 điểm):\\n  - Dung lượng 15 bức ảnh: 15 × 4 = 60 (MB) (0,30 điểm).\\n  - Dung lượng 2 đoạn video: 2 × 220 = 440 (MB) (0,30 điểm).\\n  - Tổng dung lượng toàn bộ tư liệu: 60 + 440 = 500 (MB) (0,30 điểm).\\n  - So sánh với thẻ nhớ 1 GB = 1024 MB: Vì 500 MB < 1024 MB nên thẻ nhớ 1 GB hoàn toàn đủ chỗ để lưu trữ toàn bộ tư liệu và còn dư: 1024 - 500 = 524 (MB) (0,35 điểm).\"}]}"
+    }
+  ],
+  "results": [
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Lô Anh Minh",
+      "Mon": "Tin học",
+      "TenDe": "KIỂM TRA THƯỜNG XUYÊN LẦN 1",
+      "DiemTN": "3.25",
+      "DiemTL": "4.5",
+      "DiemTru": "6",
+      "TongDiem": "1.75",
+      "NhanXetAI": "Thoát màn hình 3 lần (-6đ) | Câu 14: Đúng khái niệm thông tin, dữ liệu và mối quan hệ; hoàn toàn thiếu phần ví dụ minh họa và phần giải thích vì sao máy tính dùng dãy bit. (1.5đ) | Câu 15: Bài làm đúng và đầy đủ tất cả các ý theo đáp án mẫu, trình bày rõ ràng, chính xác. (3đ)",
+      "ChiTietBaiLam": "Câu 1 (TN): Chọn B | Đúng B\n\nCâu 2 (TN): Chọn A | Đúng A\n\nCâu 3 (TN): Chọn B | Đúng B\n\nCâu 4 (TN): Chọn C | Đúng C\n\nCâu 5 (TN): Chọn B | Đúng B\n\nCâu 6 (TN): Chọn B | Đúng B\n\nCâu 7 (TN): Chọn B | Đúng B\n\nCâu 8 (TN): Chọn B | Đúng B\n\nCâu 9 (TN): Chọn B | Đúng B\n\nCâu 10 (TN): Chọn A | Đúng A\n\nCâu 11 (TN): Chọn B | Đúng B\n\nCâu 12 (TN): Chọn B | Đúng B\n\nCâu 13 (Đ/S): Đúng 2/4 ý (+0.25đ)\n\nCâu 14 (TL - 1.5đ): \n1. Sự khác nhau giữa thông tin và dữ liệu\n\n• Dữ liệu (Data): Là các con số, chữ viết, ký hiệu, hình ảnh, âm thanh... thô, chưa qua xử lý hoặc chưa đặt vào ngữ cảnh cụ thể. Dữ liệu có thể đo lường, lưu trữ và truyền tải.\n• Thông tin (Information): Là sự hiểu biết, nhận thức mang lại ý nghĩa cho con người về thế giới xung quanh và chính bản thân mình. Thông tin hình thành khi dữ liệu được tổ chức, xử lý và đặt trong ngữ cảnh có nghĩa.\n• Mối quan hệ: Cùng một thông tin có thể được thể hiện bằng nhiều dữ liệu khác nhau (ví dụ: chữ \"Ba\" hoặc số \"3\" đều có thể biểu thị số lượng ba). Ngược lại, một dữ liệu rời rạc có thể chưa mang thông tin rõ ràng nếu thiếu ngữ cảnh.\nNhận xét của giáo viên: Đúng khái niệm thông tin, dữ liệu và mối quan hệ; hoàn toàn thiếu phần ví dụ minh họa và phần giải thích vì sao máy tính dùng dãy bit.\n\nCâu 15 (TL - 3đ): Từ khóa giúp máy tìm kiếm xác định nhanh nội dung liên quan đến nhu cầu của bạn và trả về kết quả chính xác, sát chủ đề nhất.\n\nVai trò của từ khóa trên máy tìm kiếm\n\n• Định hướng tìm kiếm: Đại diện cho nội dung hoặc vấn đề bạn cần tìm để máy tìm kiếm lọc dữ liệu đúng hướng.\n• Tiết kiệm thời gian: Chọn đúng từ khóa giúp bạn thấy thông tin cần thiết ngay ở các kết quả đầu, đỡ phải tìm đi tìm lại nhiều lần.\n• Thu hẹp phạm vi kết quả: Khi dùng từ khóa cụ thể hoặc đặt trong dấu ngoặc kép (\"...\"), kết quả sẽ tập trung hơn vào đúng cụm từ bạn cần.\n\nPhương án tìm kiếm và lưu trữ tư liệu: \"Bảo vệ môi trường xanh tại địa phương\"\n\n\na) 2 cụm từ khóa đề xuất\n\n• \"bảo vệ môi trường xanh\" địa phương — Lọc đúng c��m từ cốt lõi kết hợp với phạm vi địa phương.\n• \"phân loại rác thải tại nguồn\" trường học — Tìm giải pháp thực tế, dễ áp dụng cho bài thuyết trình nhóm.\n\nb) 2 tiêu chí kiểm tra trang web đáng tin cậy\n\n• Nguồn gốc và uy tín của trang web: Ưu tiên website của cơ quan nhà nước, tổ chức môi trường, báo chí chính thống hoặc trường học; tránh trang thiếu tác giả, thông tin mơ hồ hoặc nhiều quảng cáo gây nhiễu.\n• Tính chính xác và cập nhật: Thông tin rõ ràng, có số liệu hoặc dẫn chứng cụ thể, được cập nhật mới và khớp với kiến thức chuẩn đã học.\n\nc) Tính dung lượng và kiểm tra thẻ nhớ\n\n• Dung lượng 15 bức ảnh: \\(15 \\times 4\\text{ MB} = 60\\text{ MB}\\).\n• Dung lượng 2 đoạn video: \\(2 \\times 220\\text{ MB} = 440\\text{ MB}\\).\n• Tổng dung lượng tư liệu: \\(60\\text{ MB} + 440\\text{ MB} = \\mathbf{500\\text{ MB}}\\).\n• So sánh với thẻ nhớ \\(1\\text{ GB}\\) (\\(1024\\text{ MB}\\)):\n\t• Có đủ chỗ lưu trữ toàn bộ tư liệu.\n\t• Còn dư: \\(1024\\text{ MB} - 500\\text{ MB} = \\mathbf{524\\text{ MB}}\\).\n\nNhận xét của giáo viên: Bài làm đúng và đầy đủ tất cả các ý theo đáp án mẫu, trình bày rõ ràng, chính xác."
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6B",
+      "HoTen": "Phan Viết Dương",
+      "Mon": "Tin học",
+      "TenDe": "KIỂM TRA THƯỜNG XUYÊN LẦN 1",
+      "DiemTN": "3.25",
+      "DiemTL": "1.75",
+      "DiemTru": "0",
+      "TongDiem": "5",
+      "NhanXetAI": "Câu 15: Đúng vai trò cơ bản của từ khóa (0.25đ); bỏ trống toàn bộ phần vận dụng (a, b, c). (0.25đ) | Câu 14: Đã nêu đúng khái niệm cơ bản (0.75đ) và lí do máy tính dùng dãy bit dựa trên 2 trạng thái bật/tắt (0.75đ); nhưng thiếu ví dụ minh hoạ và giải thích chi tiết về bảng mã nhị phân. (1.5đ)",
+      "ChiTietBaiLam": "Câu 1 (TN): Chọn B | Đúng B\n\nCâu 2 (TN): Chọn A | Đúng A\n\nCâu 3 (TN): Chọn B | Đúng B\n\nCâu 4 (TN): Chọn C | Đúng C\n\nCâu 5 (TN): Chọn B | Đúng B\n\nCâu 6 (TN): Chọn B | Đúng B\n\nCâu 7 (TN): Chọn B | Đúng B\n\nCâu 8 (TN): Chọn B | Đúng B\n\nCâu 9 (TN): Chọn B | Đúng B\n\nCâu 10 (TN): Chọn A | Đúng A\n\nCâu 11 (TN): Chọn B | Đúng B\n\nCâu 12 (TN): Chọn B | Đúng B\n\nCâu 13 (Đ/S): Đúng 2/4 ý (+0.25đ)\n\nCâu 14 (TL - 1.5đ): Thông tin đem lại cho hiểu biết con người, còn dữ liệu là các dạng văn bản, con số... được lưu trên vật mang tin\nMáy tính chỉ đọc được các tín hiệu 0 và 1 vì chỉ có các tranzito biểu thị 2 trạng thái bật/tắt\nNhận xét của giáo viên: Đã nêu đúng khái niệm cơ bản (0.75đ) và lí do máy tính dùng dãy bit dựa trên 2 trạng thái bật/tắt (0.75đ); nhưng thiếu ví dụ minh hoạ và giải thích chi tiết về bảng mã nhị phân.\n\nCâu 15 (TL - 0.25đ): Từ khoá giúp chúng ta tìm thông tin theo ý muốn\nNhận xét của giáo viên: Đúng vai trò cơ bản của từ khóa (0.25đ); bỏ trống toàn bộ phần vận dụng (a, b, c)."
+    },
+    {
+      "Khoi": "6",
+      "Lop": "6A",
+      "HoTen": "Nguyễn Kỳ Nam",
+      "Mon": "Tin học",
+      "TenDe": "KIỂM TRA THƯỜNG XUYÊN LẦN 1",
+      "DiemTN": "2.25",
+      "DiemTL": "0",
+      "DiemTru": "2",
+      "TongDiem": "0.25",
+      "NhanXetAI": "Thoát màn hình 1 lần (-2đ) | Câu 15: Bài làm của học sinh không có nội dung (chỉ gồm các ký tự vô nghĩa), sai toàn bộ các ý so với đáp án mẫu. (0đ) | Câu 14: Bài làm hoàn toàn lạc đề, không trả lời bất kỳ ý nào theo đáp án mẫu. (0đ)",
+      "ChiTietBaiLam": "Câu 1 (TN): Chọn B | Đúng B\n\nCâu 2 (TN): Chọn B | Đúng A\n\nCâu 3 (TN): Chọn B | Đúng B\n\nCâu 4 (TN): Chọn C | Đúng C\n\nCâu 5 (TN): Chọn B | Đúng B\n\nCâu 6 (TN): Chọn B | Đúng B\n\nCâu 7 (TN): Chọn C | Đúng B\n\nCâu 8 (TN): Chọn A | Đúng B\n\nCâu 9 (TN): Chọn A | Đúng B\n\nCâu 10 (TN): Chọn A | Đúng A\n\nCâu 11 (TN): Chọn B | Đúng B\n\nCâu 12 (TN): Chọn B | Đúng B\n\nCâu 13 (Đ/S): Đúng 2/4 ý (+0.25đ)\n\nCâu 14 (TL - 0đ): fbnfxgnx\nNhận xét của giáo viên: Bài làm hoàn toàn lạc đề, không trả lời bất kỳ ý nào theo đáp án mẫu.\n\nCâu 15 (TL - 0đ): fdndnfg\nNhận xét của giáo viên: Bài làm của học sinh không có nội dung (chỉ gồm các ký tự vô nghĩa), sai toàn bộ các ý so với đáp án mẫu."
+    }
+  ]
+}
